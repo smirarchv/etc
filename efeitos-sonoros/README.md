@@ -1,3 +1,4 @@
+
 # Efeitos sonoros
 Efeitos sonoros de lysk.
 
@@ -8,3 +9,9 @@ Efeitos sonoros de lysk.
 ## Mensagens
 - **selecionar-resposta.mp3** — Reproduzido ao selecionar uma opção de resposta.
 - **enviar-resposta.mp3** — Reproduzido ao enviar a resposta selecionada no aviãozinho.
+
+## Momentos (WeChat)
+- **like-deslike.mp3** — Reproduzido ao curtir ou descurtir uma publicação.
+- **clique1.mp3** — Reproduzido ao clicar no balão de diálogo ou na ampulheta. Também utilizado em outras interações da interface do jogo.
+- **selecionar-resposta.mp3** — Reproduzido ao selecionar uma opção de comentário.
+- **enviar-resposta.mp3** — Reproduzido ao enviar o comentário selecionado.
